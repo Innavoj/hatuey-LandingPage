@@ -1,10 +1,10 @@
 'use server';
 /**
- * @fileOverview A Genkit flow that provides immediate answers to customer inquiries about Hatuey beer.
+ * @fileOverview Un flujo de Genkit que proporciona respuestas inmediatas a las consultas de los clientes sobre la cerveza Hatuey.
  *
- * - customerInquiryResponse - A function that handles customer inquiries.
- * - CustomerInquiryResponseInput - The input type for the customerInquiryResponse function.
- * - CustomerInquiryResponseOutput - The return type for the customerInquiryResponse function.
+ * - customerInquiryResponse - Una función que maneja las consultas de los clientes.
+ * - CustomerInquiryResponseInput - El tipo de entrada para la función customerInquiryResponse.
+ * - CustomerInquiryResponseOutput - El tipo de devolución para la función customerInquiryResponse.
  */
 
 import {ai} from '@/ai/genkit';
@@ -14,7 +14,7 @@ const CustomerInquiryResponseInputSchema = z.object({
   question: z
     .string()
     .describe(
-      "The customer's question about Hatuey beer, its products, ingredients, brewing process, or general beer-related topics."
+      "La pregunta del cliente sobre la cerveza Hatuey, sus productos, ingredientes, proceso de elaboración o temas generales relacionados con la cerveza."
     ),
 });
 export type CustomerInquiryResponseInput = z.infer<
@@ -25,7 +25,7 @@ const CustomerInquiryResponseOutputSchema = z.object({
   answer: z
     .string()
     .describe(
-      "The AI assistant's relevant and immediate answer to the customer's question."
+      "La respuesta relevante e inmediata del asistente de IA a la pregunta del cliente."
     ),
 });
 export type CustomerInquiryResponseOutput = z.infer<
@@ -42,7 +42,7 @@ const inquiryPrompt = ai.definePrompt({
   name: 'customerInquiryPrompt',
   input: {schema: CustomerInquiryResponseInputSchema},
   output: {schema: CustomerInquiryResponseOutputSchema},
-  prompt: `You are an AI customer service assistant for Hatuey beer. Your goal is to provide relevant and immediate answers to customer inquiries about Hatuey products, their ingredients, brewing process, or general beer-related topics. Be helpful and informative.\n\nCustomer Question: {{{question}}}`,
+  prompt: `Eres un asistente de servicio al cliente de IA para la cerveza Hatuey. Tu objetivo es proporcionar respuestas relevantes e inmediatas a las consultas de los clientes sobre los productos Hatuey, sus ingredientes, proceso de elaboración o temas generales relacionados con la cerveza. Sé útil e informativo.\n\nPregunta del cliente: {{{question}}}`,
 });
 
 const customerInquiryResponseFlow = ai.defineFlow(

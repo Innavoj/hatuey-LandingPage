@@ -8,7 +8,7 @@ export function Footer() {
         <div className="flex flex-col items-center gap-4 px-8 md:flex-row md:gap-2 md:px-0">
           <Logo className="h-8 w-8 text-primary" />
           <p className="text-center text-sm leading-loose md:text-left">
-            Brewed with tradition.
+            Elaborada con tradición.
           </p>
         </div>
         <div className="flex items-center gap-4">
@@ -16,7 +16,7 @@ export function Footer() {
              <WhatsAppIcon className="h-6 w-6 text-foreground hover:text-primary transition-colors" />
            </a>
            <p className="text-center text-sm">
-            © {currentYear} Hatuey, Inc. All rights reserved.
+            © {currentYear} Hatuey, Inc. Todos los derechos reservados.
           </p>
         </div>
       </div>

@@ -2,31 +2,31 @@
   "placeholderImages": [
     {
       "id": "hatuey-classic",
-      "description": "Our flagship beer, a crisp and refreshing pilsner with a rich history.",
+      "description": "Nuestra cerveza insignia, una pilsner crujiente y refrescante con una rica historia.",
       "imageUrl": "https://images.unsplash.com/photo-1585620384249-5cf9442c87f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmVlciUyMGJvdHRsZXxlbnwwfHx8fDE3NzA4NjUzNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "beer bottle"
     },
     {
       "id": "hatuey-negra",
-      "description": "A dark, Munich-style lager with notes of roasted malt and caramel.",
+      "description": "Una lager oscura estilo Múnich con notas de malta tostada y caramelo.",
       "imageUrl": "https://images.unsplash.com/photo-1716339140117-ade27f94c11b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkYXJrJTIwYmVlcnxlbnwwfHx8fDE3NzA4NjUzNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dark beer"
     },
     {
       "id": "hatuey-ipa",
-      "description": "A modern India Pale Ale, bursting with tropical fruit and citrus aromas.",
+      "description": "Una moderna India Pale Ale, rebosante de aromas a frutas tropicales y cítricos.",
       "imageUrl": "https://images.unsplash.com/photo-1612528443702-f6741f70a049?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjcmFmdCUyMGJlZXJ8ZW58MHx8fHwxNzcwODY1Mzc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "craft beer"
     },
     {
       "id": "hero-background",
-      "description": "A vibrant background showing a field of barley under a golden sun.",
+      "description": "Un fondo vibrante que muestra un campo de cebada bajo un sol dorado.",
       "imageUrl": "https://images.unsplash.com/photo-1564070815626-e0a7eb925f17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYXJsZXklMjBmaWVsZHxlbnwwfHx8fDE3NzA4NjUzNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "barley field"
     },
     {
       "id": "about-image",
-      "description": "An image showing the traditional brewing process.",
+      "description": "Una imagen que muestra el proceso de elaboración tradicional.",
       "imageUrl": "https://images.unsplash.com/photo-1630265412337-226d546f2436?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxicmV3ZXJ5JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzcwODY1Mzc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "brewery interior"
     }

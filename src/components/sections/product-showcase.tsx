@@ -18,9 +18,9 @@ export function ProductShowcase() {
     <section id="products" className="py-16 md:py-24 bg-background">
       <div className="container">
         <div className="max-w-2xl mx-auto text-center mb-12">
-          <h2 className="font-headline text-4xl md:text-5xl font-bold">Our Beers</h2>
+          <h2 className="font-headline text-4xl md:text-5xl font-bold">Nuestras Cervezas</h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Crafted with passion, brewed to perfection.
+            Elaboradas con pasión, fabricadas a la perfección.
           </p>
         </div>
         <Carousel

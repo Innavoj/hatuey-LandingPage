@@ -16,7 +16,7 @@ import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 
 const formSchema = z.object({
   question: z.string().min(10, {
-    message: 'Please ask a more detailed question (at least 10 characters).',
+    message: 'Por favor, haz una pregunta más detallada (al menos 10 caracteres).',
   }),
 });
 
@@ -46,8 +46,8 @@ export function AiAssistant() {
     } else {
       toast({
         variant: 'destructive',
-        title: 'An error occurred',
-        description: result.error || 'Could not get a response. Please try again.',
+        title: 'Ocurrió un error',
+        description: result.error || 'No se pudo obtener una respuesta. Por favor, inténtalo de nuevo.',
       });
     }
   }
@@ -56,9 +56,9 @@ export function AiAssistant() {
     <section id="ai-assistant" className="py-16 md:py-24 bg-background">
       <div className="container max-w-3xl mx-auto">
         <div className="text-center mb-12">
-            <h2 className="font-headline text-4xl md:text-5xl font-bold">Ask Our AI Expert</h2>
+            <h2 className="font-headline text-4xl md:text-5xl font-bold">Pregúntale a Nuestro Experto en IA</h2>
             <p className="mt-4 text-lg text-muted-foreground">
-                Have questions about our beer, brewing process, or history? Our AI assistant is here to help.
+                ¿Tienes preguntas sobre nuestra cerveza, proceso de elaboración o historia? Nuestro asistente de IA está aquí para ayudarte.
             </p>
         </div>
         
@@ -72,7 +72,7 @@ export function AiAssistant() {
                   render={({ field }) => (
                     <FormItem>
                       <FormControl>
-                        <Input placeholder="e.g., What kind of hops are in the Hatuey IPA?" {...field} />
+                        <Input placeholder="Ej: ¿Qué tipo de lúpulo tiene la Hatuey IPA?" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -82,10 +82,10 @@ export function AiAssistant() {
                   {isLoading ? (
                     <>
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                      Getting Answer...
+                      Obteniendo respuesta...
                     </>
                   ) : (
-                    'Ask Question'
+                    'Hacer pregunta'
                   )}
                 </Button>
               </form>

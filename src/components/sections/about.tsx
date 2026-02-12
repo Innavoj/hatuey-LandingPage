@@ -8,12 +8,12 @@ export function About() {
     <section id="about" className="py-16 md:py-24 bg-card">
       <div className="container grid md:grid-cols-2 gap-12 items-center">
         <div className="order-2 md:order-1">
-          <h2 className="font-headline text-4xl md:text-5xl font-bold">A Legacy of Taste</h2>
+          <h2 className="font-headline text-4xl md:text-5xl font-bold">Un Legado de Sabor</h2>
           <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-            Founded in Santiago de Cuba in 1914, Hatuey beer was born from a desire to create a world-class pilsner that captured the spirit of the island. For over a century, we've honored our founder's vision, using traditional methods and the finest ingredients to brew a beer that's as legendary as its name.
+            Fundada en Santiago de Cuba en 1914, la cerveza Hatuey nació del deseo de crear una pilsner de clase mundial que capturara el espíritu de la isla. Durante más de un siglo, hemos honrado la visión de nuestro fundador, utilizando métodos tradicionales y los mejores ingredientes para elaborar una cerveza tan legendaria como su nombre.
           </p>
           <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-            From the bustling streets of Havana to the tranquil shores of Varadero, Hatuey has been a symbol of Cuban pride and craftsmanship. Today, we continue that legacy, inviting you to be a part of our story.
+            Desde las bulliciosas calles de La Habana hasta las tranquilas costas de Varadero, Hatuey ha sido un símbolo del orgullo y la artesanía cubana. Hoy, continuamos ese legado, invitándote a ser parte de nuestra historia.
           </p>
         </div>
         <div className="order-1 md:order-2">

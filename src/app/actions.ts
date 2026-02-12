@@ -11,6 +11,6 @@ export async function getAIResponse(input: CustomerInquiryResponseInput) {
     return { success: true, data: result };
   } catch (error) {
     console.error(error);
-    return { success: false, error: 'Failed to get a response from the AI assistant.' };
+    return { success: false, error: 'No se pudo obtener una respuesta del asistente de IA.' };
   }
 }

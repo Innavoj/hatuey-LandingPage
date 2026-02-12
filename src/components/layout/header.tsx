@@ -18,7 +18,7 @@ export function Header() {
           <Button asChild>
             <a href="https://wa.me/5352095409" target="_blank" rel="noopener noreferrer">
               <WhatsAppIcon className="mr-2 h-5 w-5" />
-              Contact Us
+              Contáctanos
             </a>
           </Button>
         </div>
