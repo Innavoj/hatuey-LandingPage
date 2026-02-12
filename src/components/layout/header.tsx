@@ -1,6 +1,7 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { Logo, WhatsAppIcon } from '@/components/icons';
+import { WhatsAppIcon } from '@/components/icons';
 
 export function Header() {
   return (
@@ -8,7 +9,13 @@ export function Header() {
       <div className="container flex h-14 max-w-screen-2xl items-center">
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <Logo className="h-6 w-6 text-primary" />
+            <Image
+              src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Hatuey_logo.png"
+              alt="Logo de Hatuey"
+              width={28}
+              height={28}
+              className="h-7 w-7"
+            />
             <span className="font-bold font-headline sm:inline-block">
               Hatuey
             </span>
